@@ -1,0 +1,12 @@
+{
+  "people": [
+    {"name": "Elon Musk", "terms": ["Elon Musk", "Musk"], "x_handle": "elonmusk"},
+    {"name": "Jeremy Miner", "terms": ["Jeremy Miner", "7th Level"], "x_handle": "JeremyMiner"}
+  ],
+  "outlets": [
+    {"name": "Fox News", "rss": "https://moxie.foxnews.com/google-publisher/latest.xml"},
+    {"name": "ABC News", "rss": "https://abcnews.go.com/abcnews/topstories"}
+  ],
+  "social_sites": ["instagram.com", "tiktok.com", "x.com", "twitter.com"],
+  "max_items_per_person": 15
+}
